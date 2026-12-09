@@ -4,9 +4,9 @@ FoLiA Library for Python
 .. image:: https://github.com/proycon/foliapy/actions/workflows/foliapy.yml/badge.svg?branch=master
     :target: https://github.com/proycon/foliapy/actions/
 
-.. image:: http://readthedocs.org/projects/foliapy/badge/?version=latest
-	:target: http://foliapy.readthedocs.io/en/latest/?badge=latest
-	:alt: Documentation Status
+.. image:: https://www.repostatus.org/badges/latest/inactive.svg
+   :alt: Project Status: Inactive – The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows.
+   :target: https://www.repostatus.org/#inactive
 
 .. image:: http://applejack.science.ru.nl/lamabadge.php/foliapy
    :target: http://applejack.science.ru.nl/languagemachines/
