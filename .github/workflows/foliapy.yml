@@ -2,7 +2,9 @@ name: Python CI
 
 on:
   push:
-    branches: [master]
+    branches:
+      - master
+      - develop
     paths:
       - 'folia/**'
       - 'setup.py'
@@ -14,7 +16,7 @@ on:
 jobs:
   notification:
     runs-on: ubuntu-latest
-    name: Notify start to ##gitlama
+    name: Notify start to  ##gitlama
     steps:
       - name: IRC notification
         uses: Gottox/irc-message-action@v1
@@ -29,13 +31,13 @@ jobs:
     runs-on: ubuntu-latest
 
     strategy:
-        matrix:
-            python-version: ['3.7', '3.8', '3.9', '3.10']
+      matrix:
+        python-version: ['3.7', '3.8', '3.9', '3.10']
 
     steps:
       - uses: actions/checkout@v7
         with:
-            submodules: recursive
+          submodules: recursive
 
       - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@v7
@@ -59,9 +61,9 @@ jobs:
         id: pyversion
         uses: mad9000/actions-find-and-replace-string@2
         with:
-            source: ${{ matrix.python-version }}
-            find: '.'
-            replace: ''
+          source: ${{ matrix.python-version }}
+          find: '.'
+          replace: ''
 
       - name: Build and test
         id: test
